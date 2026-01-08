@@ -1,0 +1,16 @@
+.title-1{
+    padding: 55px;
+    text-align: center;
+    color: white;
+    background-color: yellow !important;
+    /*! bootstrap te atanan rengi alıyordu ve css de yazılan görünüp gidiyordu. !important ile neyin en önemli olduğu gösterdik. */
+}
+#box{
+    color: black !important;
+    width: 75% !important;
+}
+#btn-wrapper{
+    background-color: red;
+    margin: 100px auto;
+    padding: 150px;
+}
